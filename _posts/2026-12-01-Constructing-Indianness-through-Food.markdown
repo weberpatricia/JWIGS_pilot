@@ -3,10 +3,11 @@ layout: post
 title:  "Excerpt from MA Thesis: “Constructing ‘Indianness’ through Food: Identity and Food Practices in <em>The Namesake and Book of Rachel</em>” (University of Bern, 2026)"
 date:   2026-12-01
 categories: 
-    -   Subaltern-Indian-Writing
+    -   Jewish-and-Subaltern-Indian-Writing
 sections: 
-    -   secondary-sources 
-author: Asuwini Thillainathan
+    -   blog 
+author: Asuwini Thillainathan (edited by Axel Stähler)
+permalink: /constructing-indianness-through-food/
 ---
 
 <p style="text-align: justify;">

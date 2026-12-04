@@ -1,12 +1,13 @@
 ---
 layout: post
-title:  "<em>Shulamith</em>: Nourished by India"
+title:  "Meera Mahadevan, <em>Shulamith</em>: Nourished by India"
 date:   2026-10-26
 categories: 
-    -   Subaltern-Indian-Writing
+    -   Jewish-and-Subaltern-Indian-Writing
 sections: 
-    -   primary-sources 
+    -   blog 
 author: Axel Stähler
+permalink: /nourished-by-india/
 ---
 
 <p style="text-align: justify;">

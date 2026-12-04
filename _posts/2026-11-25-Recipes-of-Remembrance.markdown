@@ -3,10 +3,11 @@ layout: post
 title:  "Recipes of Remembrance: Food, Nostalgia and Memory in Esther David's Book of Rachel (A creative review)"
 date:   2026-11-25
 categories: 
-    -   Subaltern-Indian-Writing
+    -   Jewish-and-Subaltern-Indian-Writing
 sections: 
-    -   primary-sources 
+    -   blog 
 author: Aishwarya Khale
+permalink: /recipes-of-remembrance/
 ---
 
 <p style="text-align: justify;">

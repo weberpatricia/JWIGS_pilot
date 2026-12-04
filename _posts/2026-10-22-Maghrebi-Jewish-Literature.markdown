@@ -3,10 +3,11 @@ layout: post
 title:  "Maghrebi Jewish Literature"
 date:   2026-10-22
 categories: 
-    -  Maghrebin-Jewish-Writing
+    -  Maghrebi-Jewish-Writing
 sections: 
     - blog
 author: Yasmine Slimani
+permalink: /maghrebi-jewish-literature/
 ---
 
 

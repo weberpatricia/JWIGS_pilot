@@ -3,10 +3,11 @@ layout: post
 title:  "Jewish Indian Writing and the Indian Jewish Experience in Context"
 date:   2026-10-23
 categories: 
-    -   Subaltern-Indian-Writing
+    -   Jewish-and-Subaltern-Indian-Writing
 sections: 
     -   blog 
 author: Axel Stähler
+permalink: /jewish-indian-writing-and-the-indian-jewish-experience-in-context/
 ---
 
 <p style="text-align: justify;">

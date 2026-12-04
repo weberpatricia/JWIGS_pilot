@@ -7,6 +7,7 @@ categories:
 sections: 
     -   blog 
 author: Aishwarya Khale
+permalink: /corporeal-cartographies/
 ---
 
 
