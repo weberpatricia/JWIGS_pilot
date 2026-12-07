@@ -44,32 +44,32 @@ Maghrebi Jewish literature invites us to consider identities lived in the plural
 <strong>Works Cited</strong>
 </p>
 <p style="text-align: justify;">
-Assa, Sonia. “Elissa Rhaïs.” <i>Jewish Women’s Archive</i>, <a href="https://jwa.org/encyclopedia/article/rhais-elissa">https://jwa.org/encyclopedia/article/rhais-elissa</a>. Accessed 22 Oct. 2026.
+Assa, Sonia. “Elissa Rhaïs.” <em>Jewish Women’s Archive</em>, <a href="https://jwa.org/encyclopedia/article/rhais-elissa">https://jwa.org/encyclopedia/article/rhais-elissa</a>. Accessed 22 Oct. 2026.
 </p>
 <p style="text-align: justify;">
-Azagury, Yaëlle, and Frances Malino. “Blanche Bendahan.” <i>Jewish Women’s Archive</i>, 17 Feb. 2025, <a href="https://jwa.org/encyclopedia/article/bendahan-blanche">https://jwa.org/encyclopedia/article/bendahan-blanche</a>.
+Azagury, Yaëlle, and Frances Malino. “Blanche Bendahan.” <em>Jewish Women’s Archive</em>, 17 Feb. 2025, <a href="https://jwa.org/encyclopedia/article/bendahan-blanche">https://jwa.org/encyclopedia/article/bendahan-blanche</a>.
 </p>
 <p style="text-align: justify;">
-Bendahan, Blanche. <i>Mazaltob</i>. Éditions du Tambourin, 1930.
+Bendahan, Blanche. <em>Mazaltob</em>. Éditions du Tambourin, 1930.
 </p>
 <p style="text-align: justify;">
-Bénichou-Aboulker, Berthe. <i>La Kahéna, reine berbère</i>. 1933.
+Bénichou-Aboulker, Berthe. <em>La Kahéna, reine berbère</em>. 1933.
 </p>
 <p style="text-align: justify;">
-Bitton, Michele. “Berthe Bénichou-Aboulker.” <i>Jewish Women’s Archive</i>, <a href="https://jwa.org/encyclopedia/article/benichou-aboulker-berthe">https://jwa.org/encyclopedia/article/benichou-aboulker-berthe</a>. Accessed 22 Oct. 2026.
+Bitton, Michele. “Berthe Bénichou-Aboulker.” <em>Jewish Women’s Archive</em>, <a href="https://jwa.org/encyclopedia/article/benichou-aboulker-berthe">https://jwa.org/encyclopedia/article/benichou-aboulker-berthe</a>. Accessed 22 Oct. 2026.
 </p>
 <p style="text-align: justify;">
-Derrida, Jacques. <i>Monolingualism of the Other; or, The Prosthesis of Origin</i>. Translated by Patrick Mensah, Stanford University Press, 1998.
+Derrida, Jacques. <em>Monolingualism of the Other; or, The Prosthesis of Origin</em>. Translated by Patrick Mensah, Stanford University Press, 1998.
 </p>
 <p style="text-align: justify;">
-Glasberg, Rebecca Emily. <i>After Colonizer and Colonized: Algerian Jews and the Legacies of North African Literature in French</i>. PhD dissertation, University of California, Los Angeles, 2023. <i>eScholarship</i>, <a href="https://escholarship.org/uc/item/1xj875d1">https://escholarship.org/uc/item/1xj875d1</a>.
+Glasberg, Rebecca Emily. <em>After Colonizer and Colonized: Algerian Jews and the Legacies of North African Literature in French</em>. PhD dissertation, University of California, Los Angeles, 2023. <em>eScholarship</em>, <a href="https://escholarship.org/uc/item/1xj875d1">https://escholarship.org/uc/item/1xj875d1</a>.
 </p>
 <p style="text-align: justify;">
-Lévy, Sadia, and Robert Randau. <i>Rabbin: Roman de mœurs juives</i>. Havard fils, 1896.
+Lévy, Sadia, and Robert Randau. <em>Rabbin: Roman de mœurs juives</em>. Havard fils, 1896.
 </p>
 <p style="text-align: justify;">
-Rhaïs, Elissa. <i>Saâda la Marocaine</i>. Plon, 1919.
+Rhaïs, Elissa. <em>Saâda la Marocaine</em>. Plon, 1919.
 </p>
 <p style="text-align: justify;">
-Sadock, Johann. “Francophone Maghrebi Jewish Literature.” <i>Encyclopedia of Jews in the Islamic World</i>, Brill, 29 Oct. 2014, <a href="https://doi.org/10.1163/1878-9781_ejiw_com_0007970">https://doi.org/10.1163/1878-9781_ejiw_com_0007970</a>.
+Sadock, Johann. “Francophone Maghrebi Jewish Literature.” <em>Encyclopedia of Jews in the Islamic World</em>, Brill, 29 Oct. 2014, <a href="https://doi.org/10.1163/1878-9781_ejiw_com_0007970">https://doi.org/10.1163/1878-9781_ejiw_com_0007970</a>.
 </p>
