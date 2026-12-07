@@ -36,7 +36,7 @@ minima:
 
   nav_pages:
     - blog.html
-    - primary-sources.html
+    - Bibliography.html
     - secondary-sources.html
     - team-members.html
     - about.markdown
