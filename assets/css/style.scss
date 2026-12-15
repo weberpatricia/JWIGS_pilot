@@ -298,3 +298,26 @@ h6,
 .post-preview[hidden] {
   display: none;
 }
+
+.filter-search {
+  padding: 8px 16px;
+  border: 1px solid #156083;
+  border-radius: 20px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  min-width: 220px;
+  transition: border-color 0.2s;
+}
+
+.filter-search::placeholder {
+  color: #156083;
+  opacity: 0.6;
+}
+
+.filter-search:hover,
+.filter-search:focus {
+  border-color: #61947A;
+  outline: none;
+}
