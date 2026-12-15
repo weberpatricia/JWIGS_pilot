@@ -1,0 +1,41 @@
+name: Sync bibliography from Zotero
+
+on:
+  workflow_dispatch:        # manuell starten: Actions -> Sync bibliography -> Run workflow
+  schedule:
+    - cron: "0 5 * * *"     # täglich um 05:00 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests pyyaml
+
+      - name: Fetch from Zotero
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          ZOTERO_LIBRARY_ID: ${{ vars.ZOTERO_LIBRARY_ID }}
+          ZOTERO_LIBRARY_TYPE: ${{ vars.ZOTERO_LIBRARY_TYPE }}
+        run: python scripts/zotero_to_yaml.py
+
+      - name: Commit changes
+        run: |
+          if [ -z "$(git status --porcelain _data/bibliography.yml)" ]; then
+            echo "Keine Änderungen."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add _data/bibliography.yml
+            git commit -m "Update bibliography from Zotero"
+            git push
+          fi
