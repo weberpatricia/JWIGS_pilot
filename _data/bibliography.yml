@@ -4,6 +4,56 @@
   kind: web
   url: "https://www.ynetnews.com/articles/0,7340,L-4381475,00.html"
   accessed: "October 31, 2025"
+  type: secondary
+  tags: []
+  posts: []
+
+- author: "Anzaldúa, Gloria"
+  year: "1987"
+  title: "Borderlands. La Frontera: The New Mestiza"
+  kind: book
+  place: "San Francisco"
+  publisher: "Aunt Lute Books"
+  type: primary
+  tags: []
+  posts: []
+
+- author: "Brah, Avtar"
+  year: "2005"
+  title: "Cartographies of Diaspora: Contesting Identities"
+  kind: book
+  place: "London"
+  publisher: "Routledge"
+  type:
+  tags: []
+  posts: []
+
+- author: "Counihan, Carole M., and Steven Laurence Kaplan"
+  year: "2005"
+  title: "Food and Gender: Identity and Power"
+  kind: book
+  place: "New York"
+  publisher: "Routledge"
+  type:
+  tags: []
+  posts: []
+
+- author: "David, Esther"
+  year: "2006"
+  title: "Book of Rachel"
+  kind: book
+  place: "New Delhi"
+  publisher: "Viking Penguin Group"
+  type: primary
+  tags: []
+  posts: []
+
+- author: "DeVault, Marjorie L."
+  year: "1991"
+  title: "Feeding the Family: The Social Organization of Caring as Gendered Work"
+  kind: book
+  place: "Chicago"
+  publisher: "University of Chicago Press"
   type:
   tags: []
   posts: []
@@ -82,7 +132,7 @@
   place: "London"
   publisher: "Arnold Heinemann"
   note: "first published in Hindi as <em>Apna Ghar</em>, 1961"
-  type:
+  type: primary
   tags: []
   posts: []
 
@@ -92,7 +142,7 @@
   kind: article
   journal: "South Asian Review"
   volume: "34.2"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -104,7 +154,7 @@
   place: "New Delhi"
   publisher: "Speaking Tiger"
   note: "first published in Hindi as <em>Miss Samuel: Ek Yahudi Gatha</em>, 2013"
-  type:
+  type: primary
   tags: []
   posts: []
 
@@ -170,7 +220,7 @@
   kind: book
   place: "Kolkata"
   publisher: "Seagull Books"
-  type:
+  type: primary
   tags: []
   posts: []
 
@@ -180,7 +230,7 @@
   kind: article
   journal: "Journal of Indo-Judaic Studies"
   volume: "15"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -193,7 +243,7 @@
   pages: "163–80"
   place: "London"
   publisher: "Routledge"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -205,7 +255,7 @@
   editor: "Victoria Aarons, Phyllis Lassner, and Margarete Feinstein"
   place: "Oxford"
   publisher: "Oxford University Press"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -239,7 +289,7 @@
   kind: article
   journal: "Journal of Modern Jewish Studies"
   volume: "8.3"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -252,7 +302,7 @@
   pages: "191–209"
   place: "Göttingen"
   publisher: "Bonn University Press"
-  type:
+  type: secondary
   tags: []
   posts: []
 
@@ -265,6 +315,6 @@
   pages: "185–92"
   place: "Dordrecht"
   publisher: "Springer"
-  type:
+  type: secondary
   tags: []
   posts: []
