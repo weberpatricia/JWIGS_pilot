@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Meera Mahadevan, <em>Shulamith</em>: Nourished by India"
-date:   2026-10-26
+date:   2026-10-22
 categories: 
     -   Jewish-and-Subaltern-Indian-Writing
 sections: 

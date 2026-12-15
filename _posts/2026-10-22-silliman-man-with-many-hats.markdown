@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Jael silliman, <em>The Man with Many Hats</em>: Feeling Complete in India"
-date:   2026-10-27
+date:   2026-10-22
 categories: 
     -   Jewish-and-Subaltern-Indian-Writing
 sections: 

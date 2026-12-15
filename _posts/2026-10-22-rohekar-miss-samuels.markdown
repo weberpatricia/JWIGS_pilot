@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Sheela Rohekar, <em>Miss Samuel</em>: Who am I Searching for?"
-date:   2026-10-28
+date:   2026-10-22
 categories: 
     -   Subaltern-Indian-Writing
 sections: 
